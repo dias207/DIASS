@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>UIUX_Project_8_Wireframes</title>
+    <style>
+        /* Бұл Wireframe стилі: түссіз, суретсіз, тек сұр реңктер */
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #e0e0e0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .canvas {
+            background-color: #f5f5f5;
+            min-height: 2000px;
+            padding: 40px;
+            border: 2px solid #999;
+        }
+
+        h1,
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #333;
+        }
+
+        /* Экрандар тізімі блогы */
+        .list-block {
+            background: white;
+            padding: 20px;
+            border: 1px solid #000;
+            margin-bottom: 50px;
+        }
+
+        /* Контейнерлер */
+        .section-title {
+            font-weight: bold;
+            font-size: 24px;
+            margin: 30px 0 10px;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding-bottom: 20px;
+        }
+
+        /* Мобильді экрандар (Phone Frame) */
+        .phone-frame {
+            width: 250px;
+            height: 450px;
+            border: 3px solid #000;
+            background: white;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .phone-header {
+            height: 40px;
+            border-bottom: 1px solid #000;
+            text-align: center;
+            line-height: 40px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .content {
+            flex: 1;
+            padding: 10px;
+        }
+
+        .box {
+            background: #ddd;
+            border: 1px solid #999;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            font-size: 10px;
+            margin-top: auto;
+        }
+
+        /* Сайт экрандары (Desktop Frame) */
+        .desktop-frame {
+            width: 800px;
+            height: 500px;
+            border: 3px solid #000;
+            background: white;
+            margin-bottom: 40px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .web-nav {
+            height: 50px;
+            border-bottom: 2px solid #000;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            justify-content: space-between;
+        }
+
+        .web-body {
+            display: flex;
+            flex: 1;
+        }
+
+        .web-sidebar {
+            width: 150px;
+            border-right: 1px solid #000;
+            padding: 10px;
+        }
+
+        .web-content {
+            flex: 1;
+            padding: 20px;
+        }
+
+        .web-footer {
+            height: 40px;
+            border-top: 1px solid #000;
+            font-size: 10px;
+            padding: 10px;
+        }
+
+        /* Имитация элементов */
+        .img-placeholder {
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px dashed #666;
+            margin-bottom: 10px;
+        }
+
+        .line {
+            height: 8px;
+            background: #eee;
+            margin-bottom: 5px;
+            width: 80%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="canvas">
+        <h1>Page: 02_Wireframes</h1>
+
+        <div class="list-block">
+            <h2>Экрандар тізімі</h2>
+            <div style="display: flex; gap: 50px;">
+                <div>
+                    <strong>Мобильді қосымша:</strong>
+                    <ol>
+                        <li>Басты экран (Мейрамханалар)</li>
+                        <li>Мейрамхана мәзірі</li>
+                        <li>Тағам карточкасы</li>
+                        <li>Себет (Корзина)</li>
+                        <li>Тапсырысты растау</li>
+                    </ol>
+                </div>
+                <div>
+                    <strong>Сайт (Desktop):</strong>
+                    <ol>
+                        <li>Landing Page (Басты бет)</li>
+                        <li>Каталог (Іздеу нәтижесі)</li>
+                        <li>Тапсырыс беру беті</li>
+                        <li>Жеке кабинет</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-title">Мобильді қосымша (Wireframes)</div>
+        <div class="row">
+            <div class="phone-frame">
+                <div class="phone-header">Мобильді — Басты экран</div>
+                <div class="content">
+                    <div class="box" style="height: 30px;">Іздеу жолағы...</div>
+                    <div class="box" style="height: 120px;">Акциялар (баннер)</div>
+                    <div class="box" style="height: 60px;">Мейрамхана 1</div>
+                    <div class="box" style="height: 60px;">Мейрамхана 2</div>
+                </div>
+                <div class="btn">ТАҢДАУ</div>
+            </div>
+
+            <div class="phone-frame">
+                <div class="phone-header">Мобильді — Мейрамхана мәзірі</div>
+                <div class="content">
+                    <div class="img-placeholder">Мейрамхана фото</div>
+                    <div class="line"></div>
+                    <div class="line" style="width: 50%;"></div>
+                    <div class="box" style="height: 40px;">Тағам 1 + бағасы</div>
+                    <div class="box" style="height: 40px;">Тағам 2 + бағасы</div>
+                </div>
+                <div class="btn">СЕБЕТКЕ ӨТУ</div>
+            </div>
+
+            <div class="phone-frame">
+                <div class="phone-header">Мобильді — Растау</div>
+                <div class="content">
+                    <p>Төлем әдісі:</p>
+                    <div class="box" style="height: 20px;">[ ] Карта [ ] Қолма-қол</div>
+                    <p>Мекенжай:</p>
+                    <div class="box" style="height: 40px;">Көше, үй...</div>
+                </div>
+                <div class="btn">ТӨЛЕУ</div>
+            </div>
+        </div>
+
+        <div class="section-title">Сайт (Desktop Wireframes)</div>
+
+        <div class="desktop-frame">
+            <div class="web-nav">
+                <div>QuickBite LOGO</div>
+                <div style="display: flex; gap: 15px;"><span>Мәзір</span><span>Себет</span><span>Кіру</span></div>
+            </div>
+            <div class="web-body">
+                <div class="web-sidebar">
+                    <p>Сүзгілер:</p>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                    <div class="line"></div>
+                </div>
+                <div class="web-content">
+                    <h2>Сайт — Каталог (Мейрамханалар)</h2>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px;">
+                        <div class="box" style="height: 100px;">Тағам/Мейрамхана</div>
+                        <div class="box" style="height: 100px;">Тағам/Мейрамхана</div>
+                        <div class="box" style="height: 100px;">Тағам/Мейрамхана</div>
+                    </div>
+                </div>
+            </div>
+            <div class="web-footer">QuickBite 2026. Барлық құқықтар қорғалған.</div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
